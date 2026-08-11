@@ -23,3 +23,17 @@ else:
 
 # Print the generated advice
 print(advice)
+
+
+def recommend_plants(season):
+    """Return a list of plants suitable for the given season."""
+    recommendations = {
+        "summer": ["tomatoes", "sunflowers", "basil"],
+        "winter": ["kale", "garlic", "pansies"],
+    }
+    return recommendations.get(season, ["No recommendations available for this season."])
+
+
+# Print plant recommendations for the current season
+recommended = recommend_plants(season)
+print("Recommended plants for this season:", ", ".join(recommended))
